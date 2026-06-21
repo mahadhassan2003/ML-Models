@@ -1,0 +1,17 @@
+| Rank | Algorithm               | Accuracy Score |
+| ---- | ----------------------- | -------------- |
+| 1️⃣  | **Random Forest**       | **0.75**       |
+| 2️⃣  | **Logistic Regression** | **0.73**       |
+| 3️⃣  | **Decision Tree**       | **0.71**       |
+| 3️⃣  | **SVM**                 | **0.71**       |
+| 5️⃣  | **K-Nearest Neighbors** | **0.53** (0.71 After Scaling (Using Pipelines))      |
+
+
+
+| Rank | Algorithm               | Accuracy Score | Notes             |
+| ---- | ----------------------- | -------------- | ----------------- |
+| 1️⃣  | **Random Forest**       | **0.75**       | No scaling needed |
+| 2️⃣  | **Logistic Regression** | **0.73**       | Scaling improved  |
+| 3️⃣  | **Decision Tree**       | **0.71**       | No scaling needed |
+| 3️⃣  | **KNN (after scaling)** | **0.71**       | Big improvement!  |
+| 3️⃣  | **SVM**                 | **0.71**       | Scaling required  |
